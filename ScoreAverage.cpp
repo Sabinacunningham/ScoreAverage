@@ -11,7 +11,7 @@ using namespace std;
 
 int main()
 {
-	int score1, score2, score3;
+	int score1, score2, score3, sum;
 	double average;
 
 	cout << "Please enter your first score: ";
@@ -20,7 +20,8 @@ int main()
 	cin >> score2;
 	cout << "Please enter your third score: ";
 	cin >> score3;
-	average = (score1 + score2 + score3)/ 3;
+	sum = score1 + score2 + score3;
+	average = sum/3;
 	cout << "Your average three scores is " << average;
 		return 0;
 
